@@ -5,30 +5,23 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Demo</title>
 </head>
-
-<style>
-    body {
-        display: grid;
-        place-items: center;
-        height: 100vh;
-        margin: 0;
-        font-family: sans-serif;
-    }
-</style>
 <body>
-    <?php 
-            $book = "Flowers for Algernon";
-            $read = true;
-    ?>
     <h1>
-        <?php
-        if ($read) {
-                $message = "You have read $book.";
-            } else {
-                $message = "You have not read $book.";
-            }
-            echo $message;
-        ?>
+        Recommended Books
     </h1>
+
+    <?php
+        $books = [
+            "Flowers for Algernon",
+            "Pride and Prejudice",
+            "The Man Who Fell to Earth"
+        ];
+    ?>
+
+    <ul>
+        <?php foreach($books as $book) : ?>
+        <li><?= $book; ?></li>
+        <?php endforeach; ?>
+    </ul>
 </body>
 </html>
